@@ -6,7 +6,7 @@
 [![Downloads](https://img.shields.io/crates/d/moniof)](https://crates.io/crates/moniof)
 [![Recent Downloads](https://img.shields.io/crates/dr/moniof)](https://crates.io/crates/moniof)
 
-![MoniOF](https://srotas-suite-space.s3.ap-south-1.amazonaws.com/snmoniof.png)
+![MoniOF](https://srotasspace.s3.ap-south-1.amazonaws.com/srotas.svg)
 
 
 **moniof** (_Monitor Over Fetch_) is an Actix Web middleware + instrumentation crate to:
@@ -235,7 +235,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Made with ❤️ by the [Srotas Space] (https://srotas.space/open-source)
+Made with ❤️ by the [Srotas Space] (https://open-source.srotas.space)
 
 ---
 
